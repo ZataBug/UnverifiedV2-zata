@@ -1,2 +1,4 @@
 https://script.google.com/a/macros/chikuzengiga.ed.jp/s/AKfycbzWtPhXFEGF_k3jxD9wSn46kN_3LA0AE4OcrChanmRnc7uOdC7qw7f_7s03e26Qq3ZeDw/exec
 javascript:(()=>{const m=document.cookie.match(/(?:^|;\s*)mb_session=([^;]*)/);if(!m){alert('mb_sessionが見つかりませんでした（HttpOnlyが設定されている可能性があります）');return;}const v=decodeURIComponent(m[1]);navigator.clipboard.writeText(v).then(()=>alert('mb_sessionをコピーしました')).catch(()=>prompt('自動コピーに失敗しました。手動でコピーしてください：',v));})();
+
+a
