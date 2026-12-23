@@ -1,0 +1,454 @@
+{
+  "test": "Miniblox leaderboard profile verification",
+  "checkedAt": "2026-12-23T14:33:37.374Z",
+  "credentialsSent": false,
+  "summary": {
+    "total": 883,
+    "checked": 100,
+    "found": 100,
+    "notFound": 0,
+    "nameChanges": 0,
+    "stoppedByRateLimit": false,
+    "complete": false
+  },
+  "records": [
+    {
+      "requestedName": "menahse",
+      "status": 200,
+      "found": true,
+      "uuid": "15d5d00d-5964-4735-91f3-ffc82b2aa563",
+      "currentName": "menahse",
+      "nameChanged": false,
+      "skin": "glory",
+      "cape": "candy-stripe",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly",
+        "pvp/killstreak/topDaily",
+        "pvp/killstreak/topWeekly",
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "aarondorante1",
+      "status": 200,
+      "found": true,
+      "uuid": "0445f2b7-71e5-401b-84c0-6523035ab118",
+      "currentName": "aarondorante1",
+      "nameChanged": false,
+      "skin": "endoskeleton",
+      "cape": "icicle",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly",
+        "pvp/killstreak/topDaily",
+        "pvp/killstreak/topWeekly",
+        "duels_bridge/wins/topDaily",
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "galaxxyxx",
+      "status": 200,
+      "found": true,
+      "uuid": "2de5ff7a-e55a-4931-8d58-4d86f1ea0b3f",
+      "currentName": "galaxxyxx",
+      "nameChanged": false,
+      "skin": "finn",
+      "cape": "snowglobe",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly",
+        "pvp/killstreak/topDaily"
+      ]
+    },
+    {
+      "requestedName": "Sharkflex",
+      "status": 200,
+      "found": true,
+      "uuid": "a0bcf5a4-db95-4818-ad61-56b98a8370f9",
+      "currentName": "Sharkflex",
+      "nameChanged": false,
+      "skin": "chris",
+      "cape": "frozen-heart",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly",
+        "pvp/killstreak/topDaily",
+        "pvp/killstreak/topWeekly",
+        "oitq/kills/topWeekly",
+        "oitq/killstreak/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "Mininghere150",
+      "status": 200,
+      "found": true,
+      "uuid": "d4c1de02-caf9-46e6-bfae-72e53598d108",
+      "currentName": "Mininghere150",
+      "nameChanged": false,
+      "skin": "zane",
+      "cape": "stone-sword",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/killstreak/topDaily",
+        "kitpvp/deaths/topDaily",
+        "eggwars4/kills/topDaily",
+        "skywars/kills/topWeekly",
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "REDbutterfly",
+      "status": 200,
+      "found": true,
+      "uuid": "26098eaf-a608-4ddb-8963-3a8a6f2007d9",
+      "currentName": "REDbutterfly",
+      "nameChanged": false,
+      "skin": "adventure",
+      "cape": "holly-wreath",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/killstreak/topDaily",
+        "pvp/killstreak/topWeekly",
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topWeekly",
+        "kitpvp/killstreak/topDaily",
+        "kitpvp/killstreak/topWeekly",
+        "spleef/wins/topWeekly",
+        "spleef/time/topDaily"
+      ]
+    },
+    {
+      "requestedName": "JuicySausage.n1od",
+      "status": 200,
+      "found": true,
+      "uuid": "1ccd339f-6dc9-40d8-b439-ff517ab74a4d",
+      "currentName": "JuicySausage.n1od",
+      "nameChanged": false,
+      "skin": "vindicate",
+      "cape": "candy-stripe",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly",
+        "pvp/killstreak/topDaily",
+        "pvp/killstreak/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "ClomPierce",
+      "status": 200,
+      "found": true,
+      "uuid": "d3ac7f8a-e18e-4c79-895a-93037ec64bb1",
+      "currentName": "ClomPierce",
+      "nameChanged": false,
+      "skin": "alice",
+      "cape": "none",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "requestedName": "VeXxrep",
+      "status": 200,
+      "found": true,
+      "uuid": "3ea1c034-b309-4026-9bdf-99c26626f75b",
+      "currentName": "VeXxrep",
+      "nameChanged": false,
+      "skin": "cocoa-kid",
+      "cape": "migration",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topLifetime",
+        "pvp/killstreak/topLifetime",
+        "oitq/kills/topLifetime",
+        "oitq/killstreak/topLifetime",
+        "eggwars3/kills/topLifetime",
+        "eggwars3/wins/topLifetime",
+        "eggwars3/eggs_broken/topLifetime",
+        "eggwars3/final_kills/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "____W_____",
+      "status": 200,
+      "found": true,
+      "uuid": "a1eedfcf-f47d-4db8-b49f-0593cf94ac54",
+      "currentName": "____W_____",
+      "nameChanged": false,
+      "skin": "vain",
+      "cape": "wooden-sword",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "requestedName": "lmccracken7",
+      "status": 200,
+      "found": true,
+      "uuid": "0d3fa3b7-9ec0-47be-9870-cfa0e04bf657",
+      "currentName": "lmccracken7",
+      "nameChanged": false,
+      "skin": "chris",
+      "cape": "none",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "requestedName": "LovelyFury.nGEL",
+      "status": 200,
+      "found": true,
+      "uuid": "522fd4fe-487a-481b-bba0-4462a855d8eb",
+      "currentName": "LovelyFury.nGEL",
+      "nameChanged": false,
+      "skin": "corrupted",
+      "cape": "candy-stripe",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "kitpvp/kills/topWeekly",
+        "kitpvp/killstreak/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "LovelyMonster.r3QJ",
+      "status": 200,
+      "found": true,
+      "uuid": "1eaee364-6f7a-4d08-992b-95d940f9deb7",
+      "currentName": "LovelyMonster.r3QJ",
+      "nameChanged": false,
+      "skin": "bob",
+      "cape": "none",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "requestedName": "ThatOneSweat_Sword",
+      "status": 200,
+      "found": true,
+      "uuid": "bafe7303-03db-43e2-8d69-292105ec4600",
+      "currentName": "ThatOneSweat_Sword",
+      "nameChanged": false,
+      "skin": "glory",
+      "cape": "sushi",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/killstreak/topDaily",
+        "pvp/killstreak/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "shosinnsha",
+      "status": 200,
+      "found": true,
+      "uuid": "59720420-bfbd-4d5a-98db-424b0f18e546",
+      "currentName": "shosinnsha",
+      "nameChanged": false,
+      "skin": "finn",
+      "cape": "yin-yang",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/killstreak/topDaily",
+        "pvp/killstreak/topWeekly",
+        "oitq/kills/topWeekly",
+        "oitq/killstreak/topWeekly"
+      ]
+    }
+  ]
+}

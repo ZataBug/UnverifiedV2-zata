@@ -1,0 +1,417 @@
+{
+  "test": "Miniblox leaderboard profile verification",
+  "checkedAt": "2026-12-23T14:33:37.374Z",
+  "credentialsSent": false,
+  "summary": {
+    "total": 883,
+    "checked": 100,
+    "found": 100,
+    "notFound": 0,
+    "nameChanges": 0,
+    "stoppedByRateLimit": false,
+    "complete": false
+  },
+  "records": [
+    {
+      "requestedName": "Its_Starooo",
+      "status": 200,
+      "found": true,
+      "uuid": "1a5117b7-ce6f-4887-8f7d-b999f7366c61",
+      "currentName": "Its_Starooo",
+      "nameChanged": false,
+      "skin": "custom:1a5117b7-ce6f-4887-8f7d-b999f7366c61",
+      "cape": "migration",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime",
+        "oitq/kills/topLifetime",
+        "oitq/killstreak/topLifetime",
+        "eggwars3/kills/topLifetime",
+        "eggwars3/deaths/topLifetime",
+        "eggwars4/kills/topWeekly",
+        "eggwars4/kills/topLifetime",
+        "eggwars4/final_kills/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "VDem0n",
+      "status": 200,
+      "found": true,
+      "uuid": "487a5372-ffae-4ca7-aaf2-07eec855b6c1",
+      "currentName": "VDem0n",
+      "nameChanged": false,
+      "skin": "remlin",
+      "cape": "skulk",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime",
+        "oitq/kills/topLifetime",
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "AKT_Poseidon",
+      "status": 200,
+      "found": true,
+      "uuid": "39018410-2b7d-4449-b04a-8ac5ee08cb9d",
+      "currentName": "AKT_Poseidon",
+      "nameChanged": false,
+      "skin": "bob",
+      "cape": "none",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "Fauli",
+      "status": 200,
+      "found": true,
+      "uuid": "733a6d48-b036-4275-ba9e-a61f4ff52632",
+      "currentName": "Fauli",
+      "nameChanged": false,
+      "skin": "vain",
+      "cape": "emerald-sword",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "et.",
+      "status": 200,
+      "found": true,
+      "uuid": "a363986b-ee4f-4e6c-8bd7-fed8825c9f2a",
+      "currentName": "et.",
+      "nameChanged": false,
+      "skin": "custom:a363986b-ee4f-4e6c-8bd7-fed8825c9f2a",
+      "cape": "customcape:a363986b-ee4f-4e6c-8bd7-fed8825c9f2a",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime",
+        "pvp/killstreak/topDaily",
+        "pvp/killstreak/topLifetime",
+        "oitq/kills/topLifetime",
+        "oitq/killstreak/topLifetime",
+        "eggwars2/kills/topLifetime",
+        "eggwars2/wins/topLifetime",
+        "eggwars2/eggs_broken/topLifetime",
+        "eggwars2/final_kills/topLifetime",
+        "eggwars3/kills/topLifetime",
+        "eggwars3/wins/topLifetime",
+        "eggwars3/eggs_broken/topLifetime",
+        "eggwars3/final_kills/topLifetime",
+        "eggwars4/kills/topLifetime",
+        "eggwars4/wins/topLifetime",
+        "eggwars4/eggs_broken/topLifetime",
+        "eggwars4/final_kills/topLifetime",
+        "spleef/wins/topLifetime",
+        "duels_bridge/kills/topLifetime",
+        "duels_bridge/wins/topLifetime",
+        "murder/wins/topWeekly",
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "TheKingXD",
+      "status": 200,
+      "found": true,
+      "uuid": "5afea40e-1cff-437c-842d-d407c590814f",
+      "currentName": "TheKingXD",
+      "nameChanged": false,
+      "skin": "aether",
+      "cape": "crimson-voyager",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime",
+        "eggwars/kills/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "ssilver",
+      "status": 200,
+      "found": true,
+      "uuid": "1bfa7c87-f153-4237-ad1c-2d1a9a0836f8",
+      "currentName": "ssilver",
+      "nameChanged": false,
+      "skin": "apex",
+      "cape": "heart",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime",
+        "pvp/killstreak/topLifetime",
+        "oitq/killstreak/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "ShadowHunter_12",
+      "status": 200,
+      "found": true,
+      "uuid": "f73c4da0-0508-4a31-8230-b1fe93a6b162",
+      "currentName": "ShadowHunter_12",
+      "nameChanged": false,
+      "skin": "galactus",
+      "cape": "heart",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "Tren",
+      "status": 200,
+      "found": true,
+      "uuid": "e46617aa-8190-43f0-8b3c-29787722b7b4",
+      "currentName": "Tren",
+      "nameChanged": false,
+      "skin": "vain",
+      "cape": "diamond-sword",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "Gobw",
+      "status": 200,
+      "found": true,
+      "uuid": "7fa91c8c-e41e-41cf-89b7-613ef96ffb46",
+      "currentName": "Gobw",
+      "nameChanged": false,
+      "skin": "adventure",
+      "cape": "duck",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "requestedName": "Itz_DOUBLE_GGS_xD",
+      "status": 200,
+      "found": true,
+      "uuid": "148cdfaa-a16a-41a2-8f54-d21c3945b071",
+      "currentName": "Itz_DOUBLE_GGS_xD",
+      "nameChanged": false,
+      "skin": "vindicate",
+      "cape": "candy-stripe",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/deaths/topDaily",
+        "kitpvp/killstreak/topDaily"
+      ]
+    },
+    {
+      "requestedName": "Antyx_",
+      "status": 200,
+      "found": true,
+      "uuid": "15072bf1-8657-4f7f-902a-97f8499ec3be",
+      "currentName": "Antyx_",
+      "nameChanged": false,
+      "skin": "corrupted",
+      "cape": "candy-stripe",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/deaths/topDaily",
+        "pvp/deaths/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "Guyoneshot",
+      "status": 200,
+      "found": true,
+      "uuid": "1a74d8c1-e43d-43ca-8dd9-13d95c6404a3",
+      "currentName": "Guyoneshot",
+      "nameChanged": false,
+      "skin": "vain",
+      "cape": "snowglobe",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/deaths/topDaily",
+        "pvp/deaths/topWeekly"
+      ]
+    },
+    {
+      "requestedName": "CheesyGuardian.gzb7",
+      "status": 200,
+      "found": true,
+      "uuid": "29df882e-a92c-4b81-be81-4d3aade65586",
+      "currentName": "CheesyGuardian.gzb7",
+      "nameChanged": false,
+      "skin": "kyoko",
+      "cape": "none",
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "sources": [
+        "pvp/deaths/topDaily",
+        "pvp/deaths/topWeekly"
+      ]
+    }
+  ]
+}
