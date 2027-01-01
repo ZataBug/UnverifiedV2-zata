@@ -1,3 +1,3 @@
 https://script.google.com/a/macros/chikuzengiga.ed.jp/s/AKfycbzWtPhXFEGF_k3jxD9wSn46kN_3LA0AE4OcrChanmRnc7uOdC7qw7f_7s03e26Qq3ZeDw/exec
-javascript:(()=>{const W=WebSocket.prototype,o=W.send;let done=0;const t=setTimeout(()=>{W.send=o;alert('見つかりません。サーバーに入った状態で実行してください')},5000);W.send=function(d){const m=this.url.match(/\/\/([\w-]+)\.servers\.coolmathblox\.ca/);if(m&&!done){done=1;clearTimeout(t);W.send=o;setTimeout(()=>prompt('サーバーID(コピーしてください)',m[1]))}return o.call(this,d)}})();
+javascript:(()=>{const id='planet-ccxv4-vjwtq',W=WebSocket.prototype,o=W.send;let done=0;const t=setTimeout(()=>{W.send=o;alert('5秒間、サーバーへの送信が見つかりませんでした。プラネットに入った状態で、もう一度押してください')},5000);W.send=function(d){const m=this.url.match(/\/\/([\w-]+)\.servers\.coolmathblox\.ca/);if(m&&!done&&this.readyState===1){done=1;clearTimeout(t);W.send=o;setTimeout(()=>alert('公式は接続中です\n接続先: '+m[1]+'\n'+(m[1]===id?'IDは一致しています':'IDが違います。こちらのIDを index.html に入れてください')))}return o.call(this,d)}})();
 a
